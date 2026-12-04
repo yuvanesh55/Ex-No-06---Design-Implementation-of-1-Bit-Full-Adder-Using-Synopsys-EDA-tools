@@ -10,7 +10,7 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 - Synopsys PrimeWave Design Environment – For simulation setup and waveform analysis.
 - Synopsys PrimeSim HSPICE / PrimeSim – For circuit simulation and analysis.
 
-### Process Design Kit (PDK)
+### Process Design Kit (PDK) 
 - CMOS technology library (e.g., 180nm, 45nm node)  
 
 ### Computer System
